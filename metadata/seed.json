@@ -1,0 +1,6 @@
+{
+  "seed": 42,
+  "purpose": "Reproducible synthetic hourly demand generation and Gradient Boosting",
+  "generator": "numpy.random.default_rng",
+  "created_for": "Practical Task 15"
+}

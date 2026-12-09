@@ -1,0 +1,19 @@
+scenario:
+  name: hourly-cloud-demand-forecast
+  input_file: cloud_demand.csv
+  timestamp_column: timestamp
+  target_column: demand
+  minimum_history_days: 90
+  synthetic_history_days: 120
+  frequency: h
+  horizon: 24
+  rolling_step: 24
+  initial_train_hours: 1440
+  seasonal_period: 168
+  lags: [1, 2, 3, 24, 48, 72, 168]
+  test_size: 24
+  metrics: [MAE, RMSE, MASE]
+models:
+  seasonal_naive: true
+  holt_winters: true
+  gradient_boosting: true
